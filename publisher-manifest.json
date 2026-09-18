@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "2621311c5ad824fc492f06dd",
+  "owner": "mfjpfmd",
+  "repo": "page-bf066fa20ffcf78ddb3cb0cc",
+  "title": "Catnet",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "bf066fa20ffcf78ddb3cb0cc",
+      "a": "Catnet",
+      "b": "Clash Mi服务商官网",
+      "entity": "Catnet",
+      "brand": "Catnet",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "954de4bc1340b58b7c42fb29ae600eb951e9822f589fb78afc96caa516e6f589",
+      "content": {
+        "primary_entity": "Catnet",
+        "keyword1": "Catnet",
+        "keyword2": "Clash Mi服务商官网",
+        "content": {
+          "AI_DESCRIPTION": "，面向需要跨区域访问的用户提供订阅式网络加速服务。基础版每月 100GB 流量、支持 3 台设备在线，适合单人或双设备日常使用；旗舰版每月 300GB 流量、5 台设备在线，并带有 IPLC 专线游戏加速优化，适合同时使用手机、平板和电脑的场景；团队版每月 1000GB 流量、20 台设备在线，可满足小型团队的协作需求。按年付费分别约为 ¥150/年、¥350/年、¥850/年，长期使用更划算。选择前先核对自己的设备数量和每月流量消耗，再挑对应档位。",
+          "AI_HERO_SUBTITLE": "Catnet 加速器订阅套餐选择",
+          "AI_HERO_INTRO": "Catnet 提供按流量和在线设备数分档的订阅式网络加速服务，覆盖日常浏览、流媒体播放与游戏加速等场景。用户按自己的设备数量和月度流量需求选择基础版、旗舰版或团队版，再根据系统平台安装对应客户端并导入订阅。三档套餐均提供按年付费方式，适合长期稳定使用的用户。",
+          "AI_VISUAL_TITLE": "Catnet 订阅套餐对比",
+          "AI_HIGHLIGHT_1": "三档流量按需选择",
+          "AI_HIGHLIGHT_2": "支持多设备同时在线",
+          "AI_HIGHLIGHT_3": "按年付费更省预算",
+          "AI_FEATURES_INTRO": "从设备数量、流量需求与付费周期三个方面了解 Catnet 套餐的差异。",
+          "AI_FEATURES_TITLE": "套餐核心维度",
+          "AI_FEATURE_TITLE_1": "按设备数选档",
+          "AI_FEATURE_TEXT_1": "基础版 3 台、旗舰版 5 台、团队版 20 台设备同时在线，按实际终端数量匹配套餐更合适。",
+          "AI_FEATURE_TITLE_2": "按流量选量",
+          "AI_FEATURE_TEXT_2": "每月 100GB、300GB、1000GB 三档流量，流媒体和高清视频消耗较快时建议选高一档。",
+          "AI_FEATURE_TITLE_3": "按周期付费",
+          "AI_FEATURE_TEXT_3": "三档套餐均提供年付方式，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，长周期使用月均更低。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "根据系统平台挑选合适的客户端，并按对应文档导入订阅。",
+          "AI_PLANS_TITLE": "套餐档位对比",
+          "AI_PLANS_INTRO": "基础版适合单人或双设备日常使用；旗舰版适合多设备、流媒体与游戏场景；团队版适合多人协作和较大流量消耗。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_GUIDE_INTRO": "先确认自己的设备与流量需求，再完成订阅和客户端配置。",
+          "AI_STEP_TITLE_1": "选择服务档位",
+          "AI_STEP_TEXT_1": "对比基础版、旗舰版和团队版的流量、设备数与年付价格，选出符合日常使用强度的档位。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统版本、网络环境和可用的客户端类型，避免因系统限制而无法导入订阅。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "依照客户端文档添加订阅地址，完成节点选择与连接测试，即可开始使用 Catnet 服务。",
+          "AI_CLOSING_TITLE": "按需选档更省心",
+          "AI_CLOSING_TEXT": "先理清自己的设备数量与月流量，再对比三档年付价格，选定后按客户端文档配置订阅。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_ANSWER_1": "基础版适合轻度浏览与视频，旗舰版适合需要流媒体解锁和游戏加速的用户，团队版适合多设备或企业办公场景。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台设备同时在线，可根据日常使用设备数量选择。",
+          "AI_FAQ_ANSWER_3": "各套餐均提供月付与年付两种周期，年付价格相当于十个月费用，长期使用更划算。",
+          "AI_FAQ_ANSWER_4": "在客户端中导入订阅链接即可，不同设备对应不同客户端，具体导入方式可参考客户端内说明文档。",
+          "AI_FAQ_ANSWER_5": "旗舰版包含 7x24 优先工单支持，团队版配备专属客户经理，使用中遇到问题可联系支持渠道。",
+          "AI_FAQ_QUESTION_1": "Catnet 有哪些套餐可以选择？",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时几台设备使用？",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_QUESTION_4": "如何在设备上导入订阅？",
+          "AI_FAQ_QUESTION_5": "遇到连接问题如何获得支持？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "f43f57d99a4bd6e2045e616fce593c0d5f76577bdedea560e6d84c22e37c4e87",
+    "sitemap.xml": "51eabdfab027eb2c564fc3067136c0c7b3b3f56e0dec514cbb52d3e286262352",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "bfaa9a4d9a6f6e7040c4d5bbf5c585af8a721b4a748be5cdddbadc3554ebce6a"
+}
